@@ -10,13 +10,13 @@ The player controls a dot, square, or object on a bordered plane. As it moves fo
 
 ## Issue in SnakeGame
 
-1. No goal for the snake to do
+### No goal for the snake to do
 The snake game only appears snake and there are no foods or any things that can let the snake eat and do. The snake game could add food class or some goal that can let the snake do.
 
-2. Infinity loop of the snake
+### Infinity loop of the snake
 The snake will keep running even it reaches the end of the screen. The program should make the program end with maybe a break type in to terminate the program when it reaches the end.
 
-3. The program stops when left-clicking the screen
+### The program stops when left-clicking the screen
 The snake stops when the user left-clicks the screen and only can continue to run after tap space. Perhaps the program can add a pause command for the snake to stop and continue with another command.
 
 4. 
