@@ -7,3 +7,17 @@ Snake Game is the common name for a video game concept where the player maneuver
 ## Gameplay
 
 The player controls a dot, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the snake continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail or other obstacle, or itself.
+
+## Issue in SnakeGame
+
+1. No goal for the snake to do
+The snake game only appears snake and there are no foods or any things that can let the snake eat and do. The snake game could add food class or some goal that can let the snake do.
+
+2. Infinity loop of the snake
+The snake will keep running even it reaches the end of the screen. The program should make the program end with maybe a break type in to terminate the program when it reaches the end.
+
+3. The program stops when left-clicking the screen
+The snake stops when the user left-clicks the screen and only can continue to run after tap space. Perhaps the program can add a pause command for the snake to stop and continue with another command.
+
+4. 
+
