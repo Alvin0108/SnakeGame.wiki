@@ -18,7 +18,7 @@ The snake game only appears snake and there are no foods or any things that can 
 The program will never end even the snake reaches the end of the screen. Most of the snake games will be terminated after the snake reaches the end of the screen so the program may have a break command to make the program end.
 
 ### 3. The program stops when left-clicking the screen
-The snake stops when the user left-clicks the screen and it wait for the user to input anything then able to resume the program. The snake game does not require users to input anything as it just a snake eat food and achieve the goal then end the program.
+The snake stops when the user left-clicks the screen and it waits for the user to press anything such as press left, right, up, down and esc button then only can resume the program. The snake game does not require users to input anything as it just a snake eat food and achieve the goal then end the program.
 
 ### 4. Does not have a point or position recording
 The entire program is just one point move in 1 direction and keep repeating the process. The program should have some info about what position the point currently at. Other than that, the program did not record the score/point, which is one of the main aspect of classic snake game.
